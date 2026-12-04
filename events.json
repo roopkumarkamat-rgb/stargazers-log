@@ -1,0 +1,26 @@
+[
+  {
+    "repository": {
+      "name": "freeCodeCamp",
+      "owner": "freeCodeCamp",
+      "description": "A community-driven platform to learn coding."
+    },
+    "starredAt": "2025-02-14"
+  },
+  {
+    "repository": {
+      "name": "react",
+      "owner": "facebook",
+      "description": "A JavaScript library for building user interfaces."
+    },
+    "starredAt": "2025-01-28"
+  },
+  {
+    "repository": {
+      "name": "TheAlgorithms",
+      "owner": "TheAlgorithms",
+      "description": "Open-source implementations of algorithms in many languages."
+    },
+    "starredAt": "2024-12-09"
+  }
+]
